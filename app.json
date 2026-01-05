@@ -1,0 +1,87 @@
+{
+  "name": "Destiny x Baka Bot",
+  "description": "The Ultimate Telegram Music Player merged with Aesthetic Economy & Game System.",
+  "logo": "https://telegra.ph/destiny-02-24",
+  "keywords": [
+    "python3", "telegram", "musicbot", "economy", "pyrogram", "baka", "game"
+  ],
+  "env": {
+    "API_ID": {
+      "description": "Get this value from https://my.telegram.org",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Get this value from https://my.telegram.org",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "A Bot's token from Botfather",
+      "required": true
+    },
+    "MONGO_DB_URI": {
+      "description": "Get a mongodb url from https://cloud.mongodb.com. (Works for both bots)",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "The user id of the bot owner.",
+      "required": true
+    },
+    "STRING_SESSION": {
+      "description": "A Pyrogram v2 String Session for the Assistant account.",
+      "required": true
+    },
+    "API_KEY": {
+      "description": "Your API key from landconsole for music",
+      "required": true
+    },
+    "LOG_GROUP_ID": {
+      "description": "Your Log Group ID (for Music logs)",
+      "required": true
+    },
+    "LOGGER_ID": {
+      "description": "Log Channel ID (for Economy logs)",
+      "required": false
+    },
+    "MISTRAL_API_KEY": {
+      "description": "Mistral AI Key for Economy Chatbot",
+      "required": false
+    },
+    "START_IMG_URL": {
+      "description": "Start Image URL",
+      "required": false,
+      "value": "https://files.catbox.moe/gnzkrj.jpg"
+    },
+    "UPSTREAM_REPO": {
+      "description": "Git Repo URL for updates",
+      "required": false,
+      "value": "https://github.com/TEAMDESTINY/PEACExMUSIC"
+    },
+    "GIT_PYTHON_REFRESH": {
+      "value": "quiet",
+      "required": true
+    },
+    "HEROKU_API_KEY": {
+      "description": "Your Heroku account's API key",
+      "required": false
+    },
+    "HEROKU_APP_NAME": {
+      "description": "Your heroku app name",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-apt"
+    },
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+    }
+  ],
+  "stack": "container"
+}
